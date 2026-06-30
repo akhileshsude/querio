@@ -16,8 +16,11 @@ export default function App() {
       <div className="h-[50vh]">
 
       </div>
-      <div>
-        <h1 className="text-white">Chat with your Documents</h1>
+      <div className="flex flex-col justify-center items-center">
+        <h1 className="text-white/85 text-[4vw] tektur">Chat with your Documents.</h1>
+        <h2 className="text-white/60 text-[1.5vw]">Upload any document and ask anything.</h2>
+        <h2 className="text-white/60 text-[1vw]">Querio Reads. Understands. Answers.</h2>
+        <button className="mt-8 p-2 px-4 rounded-xl bg-white/85 border border-white/30 tektur text-[1.5vw] text-black hover:scale-105 ease-in-out duration-300 hover:bg-black hover:text-white/50 cursor-pointer">Get Started →</button>
       </div>
     </div>
   );
